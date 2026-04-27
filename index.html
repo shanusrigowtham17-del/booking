@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Portal</title>
+</head>
+<body>
+
+<h1>Temple Booking Portal</h1>
+
+<!-- ADMIN LOGIN -->
+<h2>Admin Login</h2>
+<input id="email" placeholder="Email"><br>
+<input id="password" type="password" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+
+<hr>
+
+<!-- ADMIN PANEL -->
+<div id="adminPanel" style="display:none;">
+  <h2>Admin Panel</h2>
+
+  <h3>Create Slot</h3>
+  <input id="date" placeholder="YYYY-MM-DD"><br>
+  <input id="time" placeholder="10:00 AM"><br>
+  <input id="limit" placeholder="Limit"><br>
+  <button onclick="createSlot()">Create Slot</button>
+
+  <h3>All Bookings</h3>
+  <div id="bookings"></div>
+</div>
+
+<hr>
+
+<!-- CUSTOMER -->
+<h2>Book a Slot</h2>
+<input id="name" placeholder="Name"><br>
+<input id="phone" placeholder="Phone"><br>
+
+<h3>Available Slots</h3>
+<div id="slots"></div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
